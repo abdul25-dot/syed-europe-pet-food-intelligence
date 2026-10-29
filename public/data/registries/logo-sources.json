@@ -1,0 +1,149 @@
+{
+  "dateChecked": "2026-10-29",
+  "logos": [
+    {
+      "id": "fressnapf-maxizoo",
+      "companyNames": [
+        "Fressnapf",
+        "Maxi Zoo"
+      ],
+      "registryIds": [
+        "fressnapf"
+      ],
+      "file": "public/assets/logos/fressnapf-maxizoo.png",
+      "scope": "joint corporate/retail brand mark",
+      "source": "https://fressnapf-holding-se.mynewsdesk.com/pressreleases/neues-logo-nach-34-jahren-fressnapf-wechselt-markengesicht-3320365",
+      "download": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/3mozgz7dvxxrkt0k293u18",
+      "provider": "Official Fressnapf Tiernahrungs GmbH newsroom",
+      "rights": "Nutzung in Medien / Media use",
+      "rightsEvidence": "The official release lists this file as FNMZ-logo_horizontal_green_sRGB.png with an explicit media-use license.",
+      "allowedContext": "Editorial identification of Fressnapf/Maxi Zoo in a factual market profile; no sponsorship implication or promotional branding.",
+      "vintage": "May2024 rebrand",
+      "status": "official press asset; media-use terms explicit",
+      "dateChecked": "2026-10-29",
+      "bytes": 187145,
+      "sha256": "dd4fa281ccae84b3dcee68d43f13cdc38f207df74a997ccb1e78049ea49b0b5e"
+    },
+    {
+      "id": "fressnapf",
+      "companyNames": [
+        "Fressnapf"
+      ],
+      "registryIds": [
+        "fressnapf"
+      ],
+      "file": "public/assets/logos/fressnapf.svg",
+      "scope": "retail brand wordmark",
+      "source": "https://commons.wikimedia.org/wiki/File:Fressnapf_Logo_2023.svg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Fressnapf_Logo_2023.svg",
+      "provider": "Wikimedia Commons; sourced from fressnapf.de",
+      "rights": "Public domain: PD-textlogo; trademark notice",
+      "rightsEvidence": "Repository classifies the artwork as public domain (simple text/geometric shapes). Trademark rights remain; source classification is not a trademark license or an endorsement. Preserve mark without alteration and use only for factual editorial identification of the named entity.",
+      "allowedContext": "Factual editorial company identification; not project branding.",
+      "vintage": "Commons title2023; current file uploaded4May2024",
+      "status": "repository public-domain classification; official-rebrand release corroborates identity",
+      "dateChecked": "2026-10-29",
+      "bytes": 12391,
+      "sha256": "09b00c6c7e62530a96c171b3c044196ebb6fb03c667e81b68ef4817fc34534f4"
+    },
+    {
+      "id": "mars-corporate",
+      "companyNames": [
+        "Mars, Incorporated"
+      ],
+      "registryIds": [
+        "mars"
+      ],
+      "file": "public/assets/logos/mars-corporate.svg",
+      "scope": "parent_company_mark",
+      "source": "https://commons.wikimedia.org/wiki/File:Mars_Incorporated_2019_logo.svg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Mars_Incorporated_2019_logo.svg",
+      "provider": "Wikimedia Commons; extracted from official Mars press-release PDF",
+      "originalCorporateSource": "https://gateway.mars.com/m/605da8f720ce4edb/original/Cocoa-Forest-Press-Release-March-21.pdf",
+      "rights": "Public domain: PD-textlogo; trademark notice",
+      "rightsEvidence": "Repository classifies the artwork as public domain (simple text/geometric shapes). Trademark rights remain; source classification is not a trademark license or an endorsement. Preserve mark without alteration and use only for factual editorial identification of the named entity.",
+      "allowedContext": "Identify Mars, Incorporated parent when discussing its Petcare division; label as parent mark, not a distinct Mars Petcare manufacturer logo.",
+      "vintage": "2019 corporate mark",
+      "status": "repository public-domain classification; not an official open-license grant",
+      "dateChecked": "2026-10-29",
+      "bytes": 3083,
+      "sha256": "f54038ef510158d10f318aa6da6677e7d8e23e585d616a4dd5c30347499ab626"
+    },
+    {
+      "id": "nestle-purina",
+      "companyNames": [
+        "Nestlé Purina PetCare"
+      ],
+      "registryIds": [
+        "purina",
+        "brand-purina"
+      ],
+      "file": "public/assets/logos/nestle-purina.svg",
+      "scope": "company/brand wordmark",
+      "source": "https://commons.wikimedia.org/wiki/File:Nestl%C3%A9_Purina_PetCare_logo.svg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Nestl%C3%A9_Purina_PetCare_logo.svg",
+      "provider": "Wikimedia Commons; source official purina.de coupon PDF",
+      "originalCorporateSource": "https://www.purina.de/hund/beneful/media/1999/online-coupon_schleckermaeulchen.pdf",
+      "rights": "Public domain: PD-shape; trademark notice",
+      "rightsEvidence": "Repository classifies the artwork as public domain (simple text/geometric shapes). Trademark rights remain; source classification is not a trademark license or an endorsement. Preserve mark without alteration and use only for factual editorial identification of the named entity.",
+      "allowedContext": "Identify Nestlé Purina PetCare in factual profile; not Ralston Purina or Purina Mills. Mark is2019 vintage; newer font may exist.",
+      "vintage": "2019 source artwork",
+      "status": "repository public-domain classification; font vintage disclosed",
+      "dateChecked": "2026-10-29",
+      "bytes": 8326,
+      "sha256": "c2ff5b6bad668f4a9b5672072fd4875988963253a4b9cd8b6e0812edf500f013"
+    },
+    {
+      "id": "royal-canin",
+      "companyNames": [
+        "Royal Canin"
+      ],
+      "registryIds": [
+        "royal-canin",
+        "brand-royal-canin"
+      ],
+      "file": "public/assets/logos/royal-canin.svg",
+      "scope": "company/brand mark",
+      "source": "https://commons.wikimedia.org/wiki/File:Royal-Canin-Logo.svg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/a/af/Royal-Canin-Logo.svg",
+      "provider": "Wikimedia Commons; file history records colors updated from company website2021",
+      "rights": "Public domain: PD-textlogo; trademark notice",
+      "rightsEvidence": "Repository classifies the artwork as public domain (simple text/geometric shapes). Trademark rights remain; source classification is not a trademark license or an endorsement. Preserve mark without alteration and use only for factual editorial identification of the named entity.",
+      "allowedContext": "Factual identification of Royal Canin; not an endorsement or a general Mars logo.",
+      "vintage": "2021 colors;2022 SVG cleanup",
+      "status": "repository public-domain classification; not an official open-license grant",
+      "dateChecked": "2026-10-29",
+      "bytes": 14970,
+      "sha256": "bb8d80f2ffc5515c9586c566d7c838fa8ba180eceb7c9136d8104400c2f80ffc"
+    },
+    {
+      "id": "vitakraft-legacy",
+      "companyNames": [
+        "Vitakraft"
+      ],
+      "registryIds": [
+        "vitakraft",
+        "brand-vitakraft"
+      ],
+      "file": "public/assets/logos/vitakraft.png",
+      "scope": "legacy brand mark",
+      "source": "https://commons.wikimedia.org/wiki/File:Vitakraft_Markenlogo_neu.png",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/4/44/Vitakraft_Markenlogo_neu.png",
+      "provider": "Wikimedia Commons; author/source Vitakraft pet care GmbH & Co. KG",
+      "rights": "PD-textlogo; copyright-holder consent to Commons publication; trademark notice",
+      "rightsEvidence": "Repository classifies the artwork as public domain (simple text/geometric shapes). Trademark rights remain; source classification is not a trademark license or an endorsement. Preserve mark without alteration and use only for factual editorial identification of the named entity.",
+      "allowedContext": "Historical identification only. Do not present as verified current2026 identity.",
+      "vintage": "2013 mark uploaded2015",
+      "status": "legacy:2026 company rebrand reported; retained only as historical source asset",
+      "dateChecked": "2026-10-29",
+      "bytes": 39875,
+      "sha256": "4800173aaca1a4354a14a98dd785066dc977168238b6730df1e2a8d4af94b936"
+    }
+  ],
+  "notes": [
+    "Official media-use permission and repository public-domain copyright classification are different evidence. No blanket company trademark permission is claimed.",
+    "No AI-generated or invented logos. Assets are original downloads; no geometry or colors edited.",
+    "Fressnapf standalone and jointMaxiZoo artwork are variants of one retail group, not two independent companies.",
+    "4 distinct active entity identities: Fressnapf, Mars parent, NestléPurina, RoyalCanin; Vitakraft retained as legacy only."
+  ]
+}

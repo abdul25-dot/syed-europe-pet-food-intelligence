@@ -1,0 +1,35 @@
+fressnapf-maxizoo
+Nutzung in Medien / Media use
+The official release lists this file as FNMZ-logo_horizontal_green_sRGB.png with an explicit media-use license.
+Source: https://fressnapf-holding-se.mynewsdesk.com/pressreleases/neues-logo-nach-34-jahren-fressnapf-wechselt-markengesicht-3320365
+Context: Editorial identification of Fressnapf/Maxi Zoo in a factual market profile; no sponsorship implication or promotional branding.
+
+fressnapf
+Public domain: PD-textlogo; trademark notice
+Repository classifies the artwork as public domain (simple text/geometric shapes). Trademark rights remain; source classification is not a trademark license or an endorsement. Preserve mark without alteration and use only for factual editorial identification of the named entity.
+Source: https://commons.wikimedia.org/wiki/File:Fressnapf_Logo_2023.svg
+Context: Factual editorial company identification; not project branding.
+
+mars-corporate
+Public domain: PD-textlogo; trademark notice
+Repository classifies the artwork as public domain (simple text/geometric shapes). Trademark rights remain; source classification is not a trademark license or an endorsement. Preserve mark without alteration and use only for factual editorial identification of the named entity.
+Source: https://commons.wikimedia.org/wiki/File:Mars_Incorporated_2019_logo.svg
+Context: Identify Mars, Incorporated parent when discussing its Petcare division; label as parent mark, not a distinct Mars Petcare manufacturer logo.
+
+nestle-purina
+Public domain: PD-shape; trademark notice
+Repository classifies the artwork as public domain (simple text/geometric shapes). Trademark rights remain; source classification is not a trademark license or an endorsement. Preserve mark without alteration and use only for factual editorial identification of the named entity.
+Source: https://commons.wikimedia.org/wiki/File:Nestl%C3%A9_Purina_PetCare_logo.svg
+Context: Identify Nestlé Purina PetCare in factual profile; not Ralston Purina or Purina Mills. Mark is2019 vintage; newer font may exist.
+
+royal-canin
+Public domain: PD-textlogo; trademark notice
+Repository classifies the artwork as public domain (simple text/geometric shapes). Trademark rights remain; source classification is not a trademark license or an endorsement. Preserve mark without alteration and use only for factual editorial identification of the named entity.
+Source: https://commons.wikimedia.org/wiki/File:Royal-Canin-Logo.svg
+Context: Factual identification of Royal Canin; not an endorsement or a general Mars logo.
+
+vitakraft-legacy
+PD-textlogo; copyright-holder consent to Commons publication; trademark notice
+Repository classifies the artwork as public domain (simple text/geometric shapes). Trademark rights remain; source classification is not a trademark license or an endorsement. Preserve mark without alteration and use only for factual editorial identification of the named entity.
+Source: https://commons.wikimedia.org/wiki/File:Vitakraft_Markenlogo_neu.png
+Context: Historical identification only. Do not present as verified current2026 identity.

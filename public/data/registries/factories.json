@@ -1,0 +1,3435 @@
+[
+  {
+    "id": "mars-verden",
+    "companyId": "mars",
+    "name": "Verden plant",
+    "country": "DE",
+    "location": "Verden",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": 1959,
+    "status": "source_report_operating",
+    "categories": [
+      "dog food",
+      "cat food"
+    ],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Germany_Pet_Food_Company_Trade_Report.docx",
+        "locator": "block 41, row 2",
+        "excerpt": "Mars Petcare | Mars' official German site says the Verden plant opened in 1959 and produces brands including Whiskas, Sheba, Cesar and Frolic. Royal Canin has belonged to Mars since 2002. | Correct Verden opening from 1960 to 1959. Do not use the 220,000 t/year figure as current capacity without a dated primary source.",
+        "reportCountry": "DE",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "Historical 220,000 t/year claim is not current verified capacity."
+    ]
+  },
+  {
+    "id": "mars-minden",
+    "companyId": "mars",
+    "name": "Minden site",
+    "country": "DE",
+    "location": "Minden",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Germany_Pet_Food_Company_Trade_Report.docx",
+        "locator": "block 126, row 2",
+        "excerpt": "Mars Petcare — Verden / Minden | Mars states that products such as FROLIC, SHEBA and CESAR are made in Verden and supplied domestically and exported abroad. The public page checked does not name the receiving companies or overseas distributors. [C4] | Named buyer: not publicly disclosed; shipment value by customer: not publicly disclosed.",
+        "reportCountry": "DE",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "Site mentioned; no commissioning or tonnage disclosed."
+    ]
+  },
+  {
+    "id": "purina-euskirchen",
+    "companyId": "purina",
+    "name": "Euskirchen Purina site",
+    "country": "DE",
+    "location": "Euskirchen",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [
+      "snacks"
+    ],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Germany_Pet_Food_Company_Trade_Report.docx",
+        "locator": "block 41, row 3",
+        "excerpt": "Nestlé Purina | Nestlé confirms the Euskirchen Purina site and states that it is the only Purina site in Europe producing snacks; the site page also calls Felix Germany's largest pet-food brand. | Treat “1905” as the history of an earlier dog-biscuit operation, not the founding year of the current Nestlé Purina multinational. Do not state 80,000 t/year as current capacity without a current source; the official current description highlights snack production.",
+        "reportCountry": "DE",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "1905 is predecessor dog-biscuit history. 80,000 t/year unsupported current capacity."
+    ]
+  },
+  {
+    "id": "saturn-bremen",
+    "companyId": "saturn",
+    "name": "Bremen",
+    "country": "DE",
+    "location": "Bremen",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Germany_Pet_Food_Company_Trade_Report.docx",
+        "locator": "block 41, row 5",
+        "excerpt": "heristo / saturn petcare / animonda | heristo says it entered pet food in 1987; animonda was established in 1991. Saturn Petcare has locations in Bremen, Hattem (Netherlands) and Terre Haute (USA); animonda is in the heristo portfolio. | Keep 1987 and 1991. Do not attribute all group output to the Bremen plant. The draft's plant/location description is too broad for group-level output.",
+        "reportCountry": "DE",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "Historical 2012 group output >380,000 t cannot be attributed to this site."
+    ]
+  },
+  {
+    "id": "saturn-hattem",
+    "companyId": "saturn",
+    "name": "Hattem",
+    "country": "NL",
+    "location": "Hattem",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Germany_Pet_Food_Company_Trade_Report.docx",
+        "locator": "block 41, row 5",
+        "excerpt": "heristo / saturn petcare / animonda | heristo says it entered pet food in 1987; animonda was established in 1991. Saturn Petcare has locations in Bremen, Hattem (Netherlands) and Terre Haute (USA); animonda is in the heristo portfolio. | Keep 1987 and 1991. Do not attribute all group output to the Bremen plant. The draft's plant/location description is too broad for group-level output.",
+        "reportCountry": "DE",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "Historical 2012 group output >380,000 t cannot be attributed to this site."
+    ]
+  },
+  {
+    "id": "saturn-terre-haute",
+    "companyId": "saturn",
+    "name": "Terre Haute",
+    "country": "US",
+    "location": "Terre Haute",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Germany_Pet_Food_Company_Trade_Report.docx",
+        "locator": "block 41, row 5",
+        "excerpt": "heristo / saturn petcare / animonda | heristo says it entered pet food in 1987; animonda was established in 1991. Saturn Petcare has locations in Bremen, Hattem (Netherlands) and Terre Haute (USA); animonda is in the heristo portfolio. | Keep 1987 and 1991. Do not attribute all group output to the Bremen plant. The draft's plant/location description is too broad for group-level output.",
+        "reportCountry": "DE",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "Historical 2012 group output >380,000 t cannot be attributed to this site."
+    ]
+  },
+  {
+    "id": "bewital-sudlohn",
+    "companyId": "bewital",
+    "name": "Südlohn-Oeding reported location",
+    "country": "DE",
+    "location": "Südlohn-Oeding",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "reported_location_facility_details_unresolved",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Germany_Pet_Food_Company_Trade_Report.docx",
+        "locator": "block 41, row 6",
+        "excerpt": "BEWITAL | Südlohn-Oeding is a commonly reported company location, but the supplied draft provides no verifiable source for the exact capacity/output figures. | Treat 28,000 t/year capacity and 28,183 t output in 2018 as historical/unverified unless a traceable source is supplied. Do not present as current.",
+        "reportCountry": "DE",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "Company location reported; original facility-specific source and historical tonnage unresolved."
+    ]
+  },
+  {
+    "id": "interquell-wehringen",
+    "companyId": "interquell",
+    "name": "Wehringen production",
+    "country": "DE",
+    "location": "Wehringen, Bavaria",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Germany_Pet_Food_Company_Trade_Report.docx",
+        "locator": "block 41, row 7",
+        "excerpt": "Interquell / Happy Dog | Official Happy Dog history says the company roots go back to 1765 and dog-food development began in the 1950s; production is described at Wehringen, Bavaria. | “Established in 1969” is wrong for the company history. “Happy Dog launched in 1969” is not supported by the official history page found; remove or provide a direct source.",
+        "reportCountry": "DE",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "rc-aimargues",
+    "companyId": "royal-canin",
+    "name": "Aimargues",
+    "country": "FR",
+    "location": "Aimargues",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": 1970,
+    "status": "source_report_operating",
+    "categories": [
+      "dry food"
+    ],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "partially_primary_verified",
+    "sourceRefs": [
+      {
+        "file": "France_Pet_Food_Market_Data_Audit_2022-2026.docx",
+        "locator": "block 40, row 2",
+        "excerpt": "Royal Canin (Mars) | Brand founded 1968 by Jean Cathary. Plants at Aimargues and Cambrai. Royal Canin reports 349,454 tonnes of kibble made at these two French plants in 2024, 85% exported to 102+ markets. | This is combined 2024 actual output, NOT plant rated capacity. Royal Canin became part of Mars in 2002. [S6, S7]",
+        "reportCountry": "FR",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [
+      {
+        "field": "opened",
+        "assertedValue": 1970,
+        "verifiedValue": 1970,
+        "unit": "year",
+        "verificationStatus": "independently_checked_primary",
+        "independentSources": [
+          {
+            "sourceOrganization": "Official company website",
+            "url": "https://www.royalcanin.com/fr/about-us/our-history/royal-canin-marque-francaise",
+            "checkedAt": "2026-10-29",
+            "evidenceFile": "research/verification/companies-primary-3.txt",
+            "notes": "Factory opening/launch;distinct from company founding",
+            "verificationStatus": "independently_checked_primary"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "349,454 tonnes is COMBINED actual output of both plants in 2024. No allocation to individual plants."
+    ]
+  },
+  {
+    "id": "rc-cambrai",
+    "companyId": "royal-canin",
+    "name": "Cambrai",
+    "country": "FR",
+    "location": "Cambrai",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [
+      "dry food"
+    ],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "France_Pet_Food_Market_Data_Audit_2022-2026.docx",
+        "locator": "block 40, row 2",
+        "excerpt": "Royal Canin (Mars) | Brand founded 1968 by Jean Cathary. Plants at Aimargues and Cambrai. Royal Canin reports 349,454 tonnes of kibble made at these two French plants in 2024, 85% exported to 102+ markets. | This is combined 2024 actual output, NOT plant rated capacity. Royal Canin became part of Mars in 2002. [S6, S7]",
+        "reportCountry": "FR",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "349,454 tonnes is COMBINED actual output of both plants in 2024. No allocation to individual plants."
+    ]
+  },
+  {
+    "id": "purina-fr-marconnelle",
+    "companyId": "purina",
+    "name": "Marconnelle",
+    "country": "FR",
+    "location": "Marconnelle",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "France_Pet_Food_Market_Data_Audit_2022-2026.docx",
+        "locator": "block 40, row 3",
+        "excerpt": "Nestlé Purina France | Five French plants: Marconnelle, Montfort-sur-Risle, Quimperlé, Veauche and Aubigny. Brands include Purina ONE, Felix, Gourmet, Friskies, Fido, Pro Plan. | 77% of Purina volume sold in France was France-made in 2024; individual plant capacity undisclosed in source. [S4, S8]",
+        "reportCountry": "FR",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "France domestic sales tonnage is not site production or capacity."
+    ]
+  },
+  {
+    "id": "purina-fr-montfort-sur-risle",
+    "companyId": "purina",
+    "name": "Montfort-sur-Risle",
+    "country": "FR",
+    "location": "Montfort-sur-Risle",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "France_Pet_Food_Market_Data_Audit_2022-2026.docx",
+        "locator": "block 40, row 3",
+        "excerpt": "Nestlé Purina France | Five French plants: Marconnelle, Montfort-sur-Risle, Quimperlé, Veauche and Aubigny. Brands include Purina ONE, Felix, Gourmet, Friskies, Fido, Pro Plan. | 77% of Purina volume sold in France was France-made in 2024; individual plant capacity undisclosed in source. [S4, S8]",
+        "reportCountry": "FR",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "France domestic sales tonnage is not site production or capacity."
+    ]
+  },
+  {
+    "id": "purina-fr-quimperle",
+    "companyId": "purina",
+    "name": "Quimperlé",
+    "country": "FR",
+    "location": "Quimperlé",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "France_Pet_Food_Market_Data_Audit_2022-2026.docx",
+        "locator": "block 40, row 3",
+        "excerpt": "Nestlé Purina France | Five French plants: Marconnelle, Montfort-sur-Risle, Quimperlé, Veauche and Aubigny. Brands include Purina ONE, Felix, Gourmet, Friskies, Fido, Pro Plan. | 77% of Purina volume sold in France was France-made in 2024; individual plant capacity undisclosed in source. [S4, S8]",
+        "reportCountry": "FR",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "France domestic sales tonnage is not site production or capacity."
+    ]
+  },
+  {
+    "id": "purina-fr-veauche",
+    "companyId": "purina",
+    "name": "Veauche",
+    "country": "FR",
+    "location": "Veauche",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "France_Pet_Food_Market_Data_Audit_2022-2026.docx",
+        "locator": "block 40, row 3",
+        "excerpt": "Nestlé Purina France | Five French plants: Marconnelle, Montfort-sur-Risle, Quimperlé, Veauche and Aubigny. Brands include Purina ONE, Felix, Gourmet, Friskies, Fido, Pro Plan. | 77% of Purina volume sold in France was France-made in 2024; individual plant capacity undisclosed in source. [S4, S8]",
+        "reportCountry": "FR",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "France domestic sales tonnage is not site production or capacity."
+    ]
+  },
+  {
+    "id": "purina-fr-aubigny",
+    "companyId": "purina",
+    "name": "Aubigny",
+    "country": "FR",
+    "location": "Aubigny",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "France_Pet_Food_Market_Data_Audit_2022-2026.docx",
+        "locator": "block 40, row 3",
+        "excerpt": "Nestlé Purina France | Five French plants: Marconnelle, Montfort-sur-Risle, Quimperlé, Veauche and Aubigny. Brands include Purina ONE, Felix, Gourmet, Friskies, Fido, Pro Plan. | 77% of Purina volume sold in France was France-made in 2024; individual plant capacity undisclosed in source. [S4, S8]",
+        "reportCountry": "FR",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "France domestic sales tonnage is not site production or capacity."
+    ]
+  },
+  {
+    "id": "normandise-vire",
+    "companyId": "normandise",
+    "name": "Le Maupas wet-food operations",
+    "country": "FR",
+    "location": "Vire (Le Maupas), Normandy",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [
+      "wet food",
+      "pouches",
+      "trays"
+    ],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "France_Pet_Food_Market_Data_Audit_2022-2026.docx",
+        "locator": "block 40, row 4",
+        "excerpt": "NORMANDISE Pet Food | Founded 1991 in Vire, Normandy by Christian and Catherine Duquesne. Wet-food / pouch / tray manufacturing at Vire (Le Maupas); brands/private-label activities. | 1991 founding, Vire operations verified. Packaging-line counts are not tonnes per year. International affiliate expansion does not equal exports from France. [S9]",
+        "reportCountry": "FR",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "sopral-plechatel",
+    "companyId": "sopral",
+    "name": "Pléchâtel plant",
+    "country": "FR",
+    "location": "Pléchâtel",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": 1975,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "France_Pet_Food_Market_Data_Audit_2022-2026.docx",
+        "locator": "block 40, row 5",
+        "excerpt": "SOPRAL / Pro-Nutrition | Flatazor brand created 1965; Pléchâtel plant opened 1975. Pro-Nutrition; Prestige, Pure Life and Protect. Company says all Pro-Nutrition pet food is made at Pléchâtel. | 2021 article discussed goal of 35,000 tonnes by 2024, not verified actual 2024 output or current rated capacity. [S10, S11]",
+        "reportCountry": "FR",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "23,000t actual2020;35,000t targeted2024 in2021 interview. Neither is current rated capacity."
+    ]
+  },
+  {
+    "id": "virbac-vauvert",
+    "companyId": "virbac",
+    "name": "Vauvert pet-food activity",
+    "country": "FR",
+    "location": "Vauvert",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": 1988,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "France_Pet_Food_Market_Data_Audit_2022-2026.docx",
+        "locator": "block 40, row 6",
+        "excerpt": "Virbac Nutrition / Veterinary HPM | Virbac says Vauvert has produced pet food since 1988; Veterinary HPM range. 2022 announcement described proposed Nîmes plant and 12,000 sqm building. | Nîmes announcement ≠ evidence operational as of audit date. Production stages were subcontracted; do not overstate in-house extrusion. [S12, S13]",
+        "reportCountry": "FR",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "Production stages subcontracted; do not assume in-house extrusion."
+    ]
+  },
+  {
+    "id": "virbac-nimes",
+    "companyId": "virbac",
+    "name": "Proposed Nîmes plant",
+    "country": "FR",
+    "location": "Nîmes",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "announced_2022_operational_status_unresolved",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "France_Pet_Food_Market_Data_Audit_2022-2026.docx",
+        "locator": "block 40, row 6",
+        "excerpt": "Virbac Nutrition / Veterinary HPM | Virbac says Vauvert has produced pet food since 1988; Veterinary HPM range. 2022 announcement described proposed Nîmes plant and 12,000 sqm building. | Nîmes announcement ≠ evidence operational as of audit date. Production stages were subcontracted; do not overstate in-house extrusion. [S12, S13]",
+        "reportCountry": "FR",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "12,000 sqm building is floor area, not tonnage or commissioning confirmation."
+    ]
+  },
+  {
+    "id": "monge-monasterolo",
+    "companyId": "monge",
+    "name": "Monasterolo di Savigliano",
+    "country": "IT",
+    "location": "Monasterolo di Savigliano",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Italy_Spain_Poland_Netherlands_Sweden_Pet_Food_Data_Audits_2022-2026.docx",
+        "locator": "block 50, row 2",
+        "excerpt": "Monge & C. S.p.A. | Established 1963; Monasterolo di Savigliano manufacturing base; Monge dog/cat food portfolio. [P] | 2013 historical production/capacity description is not 2026 rated output. [H]",
+        "reportCountry": "IT",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "morando-andezeno",
+    "companyId": "morando",
+    "name": "Andezeno dry-food plant",
+    "country": "IT",
+    "location": "Andezeno",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [
+      "dry food"
+    ],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Italy_Spain_Poland_Netherlands_Sweden_Pet_Food_Data_Audits_2022-2026.docx",
+        "locator": "block 50, row 3",
+        "excerpt": "Morando S.p.A. | Company history dates wet pet-food activity to 1955; Andezeno dry-food and Molfetta wet-food facilities; Migliorcane/Migliorgatto. [P] | No contemporary plant-specific rated t/year established. [N]",
+        "reportCountry": "IT",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "morando-molfetta",
+    "companyId": "morando",
+    "name": "Molfetta wet-food plant",
+    "country": "IT",
+    "location": "Molfetta",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [
+      "wet food"
+    ],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Italy_Spain_Poland_Netherlands_Sweden_Pet_Food_Data_Audits_2022-2026.docx",
+        "locator": "block 50, row 3",
+        "excerpt": "Morando S.p.A. | Company history dates wet pet-food activity to 1955; Andezeno dry-food and Molfetta wet-food facilities; Migliorcane/Migliorgatto. [P] | No contemporary plant-specific rated t/year established. [N]",
+        "reportCountry": "IT",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "farmina-nola",
+    "companyId": "farmina",
+    "name": "Nola plant",
+    "country": "IT",
+    "location": "Nola",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Italy_Spain_Poland_Netherlands_Sweden_Pet_Food_Data_Audits_2022-2026.docx",
+        "locator": "block 50, row 4",
+        "excerpt": "Farmina Pet Foods | Industrial roots in Russo Mangimi (1965); Italian production in Nola; N&D/Farmina portfolio. [P] | 1965 dates predecessor feed business, not every current brand/factory; global output ≠ Italian output. [P/N]",
+        "reportCountry": "IT",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "affinity-castelgomberto",
+    "companyId": "affinity",
+    "name": "Castelgomberto plant",
+    "country": "IT",
+    "location": "Castelgomberto",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Italy_Spain_Poland_Netherlands_Sweden_Pet_Food_Data_Audits_2022-2026.docx",
+        "locator": "block 50, row 5",
+        "excerpt": "Affinity Petcare | Multinational Spanish-controlled group; official Italian plant Castelgomberto; Ultima, Advance, Brekkies and Libra group brands. [P] | Global/group brands cannot be assigned to Italian factory without SKU-level evidence. [N]",
+        "reportCountry": "IT",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "united-pieve",
+    "companyId": "united",
+    "name": "Pieve Porto Morone plant",
+    "country": "IT",
+    "location": "Pieve Porto Morone",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Italy_Spain_Poland_Netherlands_Sweden_Pet_Food_Data_Audits_2022-2026.docx",
+        "locator": "block 50, row 6",
+        "excerpt": "United Petfood | Belgium-headquartered private-label group; facility in Pieve Porto Morone, Italy. [P] | No named private-label retail clients or current Italy-only t/year verified. [N]",
+        "reportCountry": "IT",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "affinity-monjos",
+    "companyId": "affinity",
+    "name": "Santa Margarida i els Monjos plant",
+    "country": "ES",
+    "location": "Santa Margarida i els Monjos",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Italy_Spain_Poland_Netherlands_Sweden_Pet_Food_Data_Audits_2022-2026.docx",
+        "locator": "block 165, row 2",
+        "excerpt": "Affinity Petcare | Spain-headquartered pet-food producer; Santa Margarida i els Monjos plant; Advance, Ultima, Brekkies, Libra. [P] | Operating facilities also in Italy and France: do not assign world group output to Spanish plant. [P/N]",
+        "reportCountry": "ES",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "united-zaragoza",
+    "companyId": "united",
+    "name": "Zaragoza plant",
+    "country": "ES",
+    "location": "Zaragoza",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Italy_Spain_Poland_Netherlands_Sweden_Pet_Food_Data_Audits_2022-2026.docx",
+        "locator": "block 165, row 3",
+        "excerpt": "United Petfood, Zaragoza | Belgian-owned private-label group; Spanish Zaragoza plant added in 2018. [P] | Private-label customer names, current rated plant t/year and exports by client unavailable. [P/N]",
+        "reportCountry": "ES",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "2018 added to group; acquisition date is not original opening."
+    ]
+  },
+  {
+    "id": "pupil-nowe-skalmierzyce",
+    "companyId": "pupil",
+    "name": "Nowe Skalmierzyce",
+    "country": "PL",
+    "location": "Nowe Skalmierzyce",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Italy_Spain_Poland_Netherlands_Sweden_Pet_Food_Data_Audits_2022-2026.docx",
+        "locator": "block 277, row 2",
+        "excerpt": "PUPIL Foods | Company reports 1996 business origins and wet/dry sites in Nowe Skalmierzyce and Odolanów; PUPIL, TEO, FOLK and veterinary ranges. [P] | Company ownership/acquisition developments in 2025 should be cross-checked against latest corporate register before business outreach. [P/N]",
+        "reportCountry": "PL",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "Two wet/dry sites; category allocation not established by uploaded report."
+    ]
+  },
+  {
+    "id": "pupil-odolanow",
+    "companyId": "pupil",
+    "name": "Odolanów",
+    "country": "PL",
+    "location": "Odolanów",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Italy_Spain_Poland_Netherlands_Sweden_Pet_Food_Data_Audits_2022-2026.docx",
+        "locator": "block 277, row 2",
+        "excerpt": "PUPIL Foods | Company reports 1996 business origins and wet/dry sites in Nowe Skalmierzyce and Odolanów; PUPIL, TEO, FOLK and veterinary ranges. [P] | Company ownership/acquisition developments in 2025 should be cross-checked against latest corporate register before business outreach. [P/N]",
+        "reportCountry": "PL",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "Two wet/dry sites; category allocation not established by uploaded report."
+    ]
+  },
+  {
+    "id": "dolina-polanowo",
+    "companyId": "dolina",
+    "name": "Polanowo operations",
+    "country": "PL",
+    "location": "Polanowo",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Italy_Spain_Poland_Netherlands_Sweden_Pet_Food_Data_Audits_2022-2026.docx",
+        "locator": "block 277, row 3",
+        "excerpt": "Dolina Noteci | Domestic pet-food brand and Polish factory operations, including Polanowo, documented on corporate website. [P] | No current independently verified combined Polish factory capacity. [N]",
+        "reportCountry": "PL",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "united-jedlinsk",
+    "companyId": "united",
+    "name": "Jedlińsk pouch plant",
+    "country": "PL",
+    "location": "Jedlińsk",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": 2025,
+    "status": "source_report_operating",
+    "categories": [
+      "pouches"
+    ],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Italy_Spain_Poland_Netherlands_Sweden_Pet_Food_Data_Audits_2022-2026.docx",
+        "locator": "block 277, row 4",
+        "excerpt": "United Petfood Poland | Belgian-headquartered manufacturer; Jedlińsk pouch plant opened 2025; also Polish sites in corporate timeline. [P] | New line/factory and full group footprint ≠ an audited national t/year capacity. [P/N]",
+        "reportCountry": "PL",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "vobra-veghel",
+    "companyId": "vobra",
+    "name": "Veghel manufacturer",
+    "country": "NL",
+    "location": "Veghel",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Italy_Spain_Poland_Netherlands_Sweden_Pet_Food_Data_Audits_2022-2026.docx",
+        "locator": "block 390, row 2",
+        "excerpt": "Vobra Special Petfoods | Founded 1932; Veghel manufacturer; CaroCroc, SANIMED, CASA-FERA, Impress Your Dog; private label. [P] | Claim “180,000 kg per day” is stated operating production, not independently audited annual nameplate t/year. [P/N]",
+        "reportCountry": "NL",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "Company claim180,000kg/day cannot be annualised without operating days."
+    ]
+  },
+  {
+    "id": "prins-veenendaal",
+    "companyId": "prins",
+    "name": "Veenendaal reported base",
+    "country": "NL",
+    "location": "Veenendaal",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "reported_site_production_details_unresolved",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Italy_Spain_Poland_Netherlands_Sweden_Pet_Food_Data_Audits_2022-2026.docx",
+        "locator": "block 390, row 3",
+        "excerpt": "Prins Petfoods | Dutch family pet-food brand founded 1963; Veenendaal base described in 2024 corporate booklet. [P/H] | Company history and site ≠ verification of present 2025 facility t/year. [N]",
+        "reportCountry": "NL",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "united-nl-coevorden",
+    "companyId": "united",
+    "name": "Coevorden",
+    "country": "NL",
+    "location": "Coevorden",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Italy_Spain_Poland_Netherlands_Sweden_Pet_Food_Data_Audits_2022-2026.docx",
+        "locator": "block 390, row 4",
+        "excerpt": "United Petfood Netherlands | Belgian-headquartered private label group reports Dutch sites including Coevorden, Waalwijk, Hoogeveen, Heerhugowaard, Nieuwkoop. [P] | Acquired brands/sites and corporate group output must not be double counted as Dutch production. [P/N]",
+        "reportCountry": "NL",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "united-nl-waalwijk",
+    "companyId": "united",
+    "name": "Waalwijk",
+    "country": "NL",
+    "location": "Waalwijk",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Italy_Spain_Poland_Netherlands_Sweden_Pet_Food_Data_Audits_2022-2026.docx",
+        "locator": "block 390, row 4",
+        "excerpt": "United Petfood Netherlands | Belgian-headquartered private label group reports Dutch sites including Coevorden, Waalwijk, Hoogeveen, Heerhugowaard, Nieuwkoop. [P] | Acquired brands/sites and corporate group output must not be double counted as Dutch production. [P/N]",
+        "reportCountry": "NL",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "united-nl-hoogeveen",
+    "companyId": "united",
+    "name": "Hoogeveen",
+    "country": "NL",
+    "location": "Hoogeveen",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Italy_Spain_Poland_Netherlands_Sweden_Pet_Food_Data_Audits_2022-2026.docx",
+        "locator": "block 390, row 4",
+        "excerpt": "United Petfood Netherlands | Belgian-headquartered private label group reports Dutch sites including Coevorden, Waalwijk, Hoogeveen, Heerhugowaard, Nieuwkoop. [P] | Acquired brands/sites and corporate group output must not be double counted as Dutch production. [P/N]",
+        "reportCountry": "NL",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "united-nl-heerhugowaard",
+    "companyId": "united",
+    "name": "Heerhugowaard",
+    "country": "NL",
+    "location": "Heerhugowaard",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Italy_Spain_Poland_Netherlands_Sweden_Pet_Food_Data_Audits_2022-2026.docx",
+        "locator": "block 390, row 4",
+        "excerpt": "United Petfood Netherlands | Belgian-headquartered private label group reports Dutch sites including Coevorden, Waalwijk, Hoogeveen, Heerhugowaard, Nieuwkoop. [P] | Acquired brands/sites and corporate group output must not be double counted as Dutch production. [P/N]",
+        "reportCountry": "NL",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "united-nl-nieuwkoop",
+    "companyId": "united",
+    "name": "Nieuwkoop",
+    "country": "NL",
+    "location": "Nieuwkoop",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Italy_Spain_Poland_Netherlands_Sweden_Pet_Food_Data_Audits_2022-2026.docx",
+        "locator": "block 390, row 4",
+        "excerpt": "United Petfood Netherlands | Belgian-headquartered private label group reports Dutch sites including Coevorden, Waalwijk, Hoogeveen, Heerhugowaard, Nieuwkoop. [P] | Acquired brands/sites and corporate group output must not be double counted as Dutch production. [P/N]",
+        "reportCountry": "NL",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "ppf-vargarda",
+    "companyId": "ppf-nordics",
+    "name": "Vårgårda manufacturing",
+    "country": "SE",
+    "location": "Vårgårda",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Italy_Spain_Poland_Netherlands_Sweden_Pet_Food_Data_Audits_2022-2026.docx",
+        "locator": "block 500, row 2",
+        "excerpt": "PPF Nordics AB / Doggy, Bozita, Mjau | Swedish pet-food manufacturing around Vårgårda; brands Doggy, Bozita and Mjau; historical roots trace to 1903 in company narratives. [P/H] | Doggy/Bozita/Mjau are not three separate independent manufacturers in current portfolio; exact 2025 factory t/year unverified. [P/N]",
+        "reportCountry": "SE",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "svenska-stenstorp",
+    "companyId": "svenska",
+    "name": "Stenstorp manufacturing",
+    "country": "SE",
+    "location": "Stenstorp, near Skövde",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Italy_Spain_Poland_Netherlands_Sweden_Pet_Food_Data_Audits_2022-2026.docx",
+        "locator": "block 500, row 3",
+        "excerpt": "Svenska Hundfoder AB | Family-operated Swedish pet-food producer around Stenstorp, near Skövde; started 1982; Carrier dog-food brand. [P] | Company promotional size/rank claims are self-reported, not audited market share. [P/N]",
+        "reportCountry": "SE",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "united-ghent",
+    "companyId": "united",
+    "name": "Ghent dry-food plant",
+    "country": "BE",
+    "location": "Ghent",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": 2003,
+    "status": "source_report_operating",
+    "categories": [
+      "dry dog/cat food"
+    ],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_5_Countries.docx",
+        "locator": "block 47, row 2",
+        "excerpt": "United Petfood | Belgium-headquartered private-label producer; historical Dumoulin animal-feed roots 1937; Ghent pet-food facility recorded in 2003. Dry dog/cat food is produced at Ghent. [P] | Group output of 1.4m+ tonnes and 31 factories (current corporate site) is international, NOT Belgian factory output. [P/N]",
+        "reportCountry": "BE",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "fides-ostend",
+    "companyId": "fides",
+    "name": "Ostend plant",
+    "country": "BE",
+    "location": "Ostend",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [
+      "dry dog/cat food"
+    ],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_5_Countries.docx",
+        "locator": "block 47, row 3",
+        "excerpt": "Fides Petfood | Belgian family private-label dry dog/cat-food manufacturer with sites at Ostend, Belgium, and Longué-Jumelles, France; company says family-owned since 1947. [P] | Published >150,000 tonnes/year is BOTH SITES COMBINED; do not report it as Ostend capacity. [P]",
+        "reportCountry": "BE",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      ">150,000t/year is both BE+FR sites combined, not Ostend capacity."
+    ]
+  },
+  {
+    "id": "fides-longue",
+    "companyId": "fides",
+    "name": "Longué-Jumelles plant",
+    "country": "FR",
+    "location": "Longué-Jumelles",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [
+      "dry dog/cat food"
+    ],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_5_Countries.docx",
+        "locator": "block 47, row 3",
+        "excerpt": "Fides Petfood | Belgian family private-label dry dog/cat-food manufacturer with sites at Ostend, Belgium, and Longué-Jumelles, France; company says family-owned since 1947. [P] | Published >150,000 tonnes/year is BOTH SITES COMBINED; do not report it as Ostend capacity. [P]",
+        "reportCountry": "BE",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      ">150,000t/year is both BE+FR sites combined, not this plant capacity."
+    ]
+  },
+  {
+    "id": "granovit-kaiseraugst",
+    "companyId": "granovit",
+    "name": "Kaiseraugst pet-food line",
+    "country": "CH",
+    "location": "Kaiseraugst",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_5_Countries.docx",
+        "locator": "block 157, row 2",
+        "excerpt": "Granovit AG | Swiss independent feed business with pet-food line at Kaiseraugst; dogdog, catcat, Farmer Dog/Cat, Iso-dog/Iso-cat; company states >100 years in feed. [P] | Corporate feed total/three sites (Lucens, Kaiseraugst, Gossau) must not all be classified as dog/cat-food factory capacity. [N]",
+        "reportCountry": "CH",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "Lucens/Gossau wider feed sites are not assigned dog/cat capacity."
+    ]
+  },
+  {
+    "id": "naturapet-frauenfeld",
+    "companyId": "naturapet",
+    "name": "Frauenfeld production",
+    "country": "CH",
+    "location": "Frauenfeld",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_5_Countries.docx",
+        "locator": "block 157, row 3",
+        "excerpt": "naturaPET AG | Swiss family business producing dog/cat food in Frauenfeld; own brands naturaDOG/naturaCAT and third-party/private labels. [P] | No current factory-rated tonnes/year published in checked primary source. [N]",
+        "reportCountry": "CH",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "ospelt-bendern",
+    "companyId": "ospelt",
+    "name": "Bendern pet-food plant",
+    "country": "LI",
+    "location": "Bendern",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_5_Countries.docx",
+        "locator": "block 157, row 6",
+        "excerpt": "Ospelt group (geographic exclusion) | Ospelt group is headquartered in Liechtenstein; its Bendern pet-food plant is in Liechtenstein and Apolda pet-food site in Germany. [P] | Do NOT misclassify the Bendern plant as a Swiss pet-food factory just because the group also owns Swiss food facilities. [P]",
+        "reportCountry": "CH",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "Liechtenstein, not Switzerland."
+    ]
+  },
+  {
+    "id": "ospelt-apolda",
+    "companyId": "ospelt",
+    "name": "Apolda pet-food site",
+    "country": "DE",
+    "location": "Apolda",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_5_Countries.docx",
+        "locator": "block 157, row 6",
+        "excerpt": "Ospelt group (geographic exclusion) | Ospelt group is headquartered in Liechtenstein; its Bendern pet-food plant is in Liechtenstein and Apolda pet-food site in Germany. [P] | Do NOT misclassify the Bendern plant as a Swiss pet-food factory just because the group also owns Swiss food facilities. [P]",
+        "reportCountry": "CH",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "austria-pottelsdorf",
+    "companyId": "austria-petfood",
+    "name": "Pöttelsdorf canned-food plant",
+    "country": "AT",
+    "location": "Pöttelsdorf, Burgenland",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [
+      "canned dog/cat food"
+    ],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_5_Countries.docx",
+        "locator": "block 265, row 2",
+        "excerpt": "Austria Pet Food GmbH | Founded 2012, Pöttelsdorf, Burgenland; high-quality canned dog/cat food for private labels. Company publishes 2023 expansion plan. [P] | 2023 expansion planned 60,000→90,000 t/y, not independently confirmed 2025 operational rated capacity. [H/N]",
+        "reportCountry": "AT",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "2023 expansion60,000→90,000t/y planned; 2025 operational rating unconfirmed."
+    ]
+  },
+  {
+    "id": "henne-outrup",
+    "companyId": "henne",
+    "name": "Outrup production",
+    "country": "DK",
+    "location": "Outrup",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": 1993,
+    "status": "source_report_operating",
+    "categories": [
+      "fish/salmon dog/cat food"
+    ],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_5_Countries.docx",
+        "locator": "block 371, row 2",
+        "excerpt": "Henne Pet Food A/S | Danish family-run producer in Outrup; began producing pet food in 1993; fish/salmon based dog and cat food, including Kronch/Henne portfolio. [P] | Germany office (Flensburg/Tarp) and 26-country exports are disclosed; no factory-rated current t/year or named importer by year. [P/N]",
+        "reportCountry": "DK",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "united-olgod",
+    "companyId": "united",
+    "name": "Ølgod factory",
+    "country": "DK",
+    "location": "Ølgod",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_5_Countries.docx",
+        "locator": "block 371, row 3",
+        "excerpt": "United Petfood Denmark | Belgian-owned multinational group acquired a production facility in Ølgod, Denmark in 2024. [P] | Acquisition year does NOT equal first factory start-up; parent 1.4m+ tonnes is group-wide. [P/N]",
+        "reportCountry": "DK",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "Acquired2024; original factory opening not disclosed."
+    ]
+  },
+  {
+    "id": "aller-denmark-closed",
+    "companyId": "aller",
+    "name": "Former Danish factory",
+    "country": "DK",
+    "location": null,
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_closed_2015",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_5_Countries.docx",
+        "locator": "block 371, row 4",
+        "excerpt": "Aller Petfood Group A/S | Danish family-founded feed business 1921; petfood activity from the 1970s; ALL DOGS & CATS and TASTY brands. [P] | CRITICAL: company states the Danish factory CLOSED in 2015; current official manufacturing sites are in RUSSIA, not verifiable Danish output. [P]",
+        "reportCountry": "DK",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "Exclude from current Danish manufacturing capacity."
+    ]
+  },
+  {
+    "id": "aller-ru-st-petersburg",
+    "companyId": "aller-russia",
+    "name": "St Petersburg",
+    "country": "RU",
+    "location": "St Petersburg",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_5_Countries.docx",
+        "locator": "block 433, row 4",
+        "excerpt": "Aller Petfood Group A/S | Aller Petfood LLC, Russia (St Petersburg and Tver facilities) | Official ownership/production network; products made in Russia must not be registered as Danish-origin exports automatically. [P]",
+        "reportCountry": "DK",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "aller-ru-tver",
+    "companyId": "aller-russia",
+    "name": "Tver",
+    "country": "RU",
+    "location": "Tver",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_5_Countries.docx",
+        "locator": "block 433, row 4",
+        "excerpt": "Aller Petfood Group A/S | Aller Petfood LLC, Russia (St Petersburg and Tver facilities) | Official ownership/production network; products made in Russia must not be registered as Danish-origin exports automatically. [P]",
+        "reportCountry": "DK",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "felleskjopet-vaksdal",
+    "companyId": "felleskjopet",
+    "name": "Vaksdal Appetitt manufacture",
+    "country": "NO",
+    "location": "Vaksdal, near Bergen",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_5_Countries.docx",
+        "locator": "block 480, row 2",
+        "excerpt": "Felleskjøpet Agri SA | Norwegian agricultural cooperative and pet-food brand owner; Appetitt dog/cat nutrition confirmed manufactured in Vaksdal near Bergen. Also markets Labb. [P] | Overall cooperative feed turnover/plant tonnage is not necessarily pet-food output; separate cat/dog site capacity not verified. [P/N]",
+        "reportCountry": "NO",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "vom-trogstad",
+    "companyId": "vom",
+    "name": "Trøgstad raw-food plant",
+    "country": "NO",
+    "location": "Trøgstad, Indre Østfold",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": 2000,
+    "status": "source_report_operating",
+    "categories": [
+      "raw/frozen dog/cat food"
+    ],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_5_Countries.docx",
+        "locator": "block 480, row 3",
+        "excerpt": "VOM og Hundemat AS | Family raw dog/cat-food producer founded and manufacturing in 2000; production at Trøgstad, Indre Østfold. [P] | Raw/frozen food may fall under classification beyond retail HS230910, do not attribute its sales to customs country totals. [P/N]",
+        "reportCountry": "NO",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "norsk-sirevag",
+    "companyId": "norsk",
+    "name": "Sirevåg",
+    "country": "NO",
+    "location": "Sirevåg",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [
+      "freeze-dried food",
+      "canned food",
+      "frozen food"
+    ],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_5_Countries.docx",
+        "locator": "block 480, row 4",
+        "excerpt": "Norsk Dyremat AS / Norwegian Pet Food | Company lists production facilities at Sirevåg and Frei; manufactures freeze-dried, canned and frozen dog/cat food, including OEM for European brand customers. [P] | Factory-specific rated annual tonnes and exact named OEM customers remain undisclosed. [P/N]",
+        "reportCountry": "NO",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "norsk-frei",
+    "companyId": "norsk",
+    "name": "Frei",
+    "country": "NO",
+    "location": "Frei",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [
+      "freeze-dried food",
+      "canned food",
+      "frozen food"
+    ],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_5_Countries.docx",
+        "locator": "block 480, row 4",
+        "excerpt": "Norsk Dyremat AS / Norwegian Pet Food | Company lists production facilities at Sirevåg and Frei; manufactures freeze-dried, canned and frozen dog/cat food, including OEM for European brand customers. [P] | Factory-specific rated annual tonnes and exact named OEM customers remain undisclosed. [P/N]",
+        "reportCountry": "NO",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "prima-nokia",
+    "companyId": "prima",
+    "name": "Nokia",
+    "country": "FI",
+    "location": "Nokia",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_9_Countries.docx",
+        "locator": "block 249, row 2",
+        "excerpt": "Prima Pet Premium Oy / VAFO | Finnish producer/brand company; official site identifies manufacture at Nokia and Mellilä and brands Hau-Hau, PrimaDog, PrimaCat and Dagsmark. [P] | Not every SKU is Finnish-made; group facilities outside Finland and subcontractors must be separated.",
+        "reportCountry": "FI",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "Not every portfolio SKU is Finnish made."
+    ]
+  },
+  {
+    "id": "prima-mellila",
+    "companyId": "prima",
+    "name": "Mellilä",
+    "country": "FI",
+    "location": "Mellilä",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_9_Countries.docx",
+        "locator": "block 249, row 2",
+        "excerpt": "Prima Pet Premium Oy / VAFO | Finnish producer/brand company; official site identifies manufacture at Nokia and Mellilä and brands Hau-Hau, PrimaDog, PrimaCat and Dagsmark. [P] | Not every SKU is Finnish-made; group facilities outside Finland and subcontractors must be separated.",
+        "reportCountry": "FI",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "Not every portfolio SKU is Finnish made."
+    ]
+  },
+  {
+    "id": "alconor-carei",
+    "companyId": "alconor",
+    "name": "Carei Pet Food division",
+    "country": "RO",
+    "location": "Carei",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": 217000,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "partially_primary_verified",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_9_Countries.docx",
+        "locator": "block 352, row 2",
+        "excerpt": "Alconor Pet Food, Carei | 217,000 tonnes/year current capacity CLAIMED by manufacturer [P] | Company-publicised rated capacity following expansion, not verified actual yearly output or independent engineering audit.",
+        "reportCountry": "RO",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [
+      {
+        "field": "ratedCapacity",
+        "assertedValue": 217000,
+        "verifiedValue": 217000,
+        "unit": "t/year",
+        "year": null,
+        "verificationStatus": "independently_checked_primary",
+        "sourceRefs": [
+          {
+            "file": "Pet_Food_Audit_9_Countries.docx",
+            "locator": "block 352, row 2",
+            "excerpt": "Alconor Pet Food, Carei | 217,000 tonnes/year current capacity CLAIMED by manufacturer [P] | Company-publicised rated capacity following expansion, not verified actual yearly output or independent engineering audit.",
+            "reportCountry": "RO",
+            "urls": [],
+            "status": "source_report_only"
+          }
+        ],
+        "independentSources": [
+          {
+            "sourceOrganization": "Official company website",
+            "url": "https://www.alconor.ro/en/our-factory/petfood",
+            "checkedAt": "2026-10-29",
+            "evidenceFile": "research/verification/companies-primary-2.txt",
+            "notes": "Carei expanded current rated capacity217,000;baseline50,000",
+            "verificationStatus": "independently_checked_primary"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Manufacturer rated claim after expansion; not independently audited or actual output."
+    ]
+  },
+  {
+    "id": "transavia-ciugud",
+    "companyId": "transavia",
+    "name": "Planned Ciugud pet-food investment",
+    "country": "RO",
+    "location": "Ciugud, Alba",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "announced_2025_commissioning_unresolved",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_9_Countries.docx",
+        "locator": "block 349, row 3",
+        "excerpt": "Transavia — Ciugud, Alba | In Nov 2025 announced planned pet-food industrial investment and anticipated production start in second half 2026. [P/H] | Future planned operation is not proof of 2025 output or facility operating at audit cut-off.",
+        "reportCountry": "RO",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "Start anticipated second half2026; EUR150m investment is not capacity."
+    ]
+  },
+  {
+    "id": "ppf-hu-dombovar-kaposszekcso",
+    "companyId": "ppf",
+    "name": "Dombóvár-Kaposszekcső",
+    "country": "HU",
+    "location": "Dombóvár-Kaposszekcső",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_9_Countries.docx",
+        "locator": "block 449, row 2",
+        "excerpt": "Partner in Pet Food (PPF) | Company headquartered in Budapest with Hungarian manufacturing addresses Dombóvár-Kaposszekcső, Sopronhorpács, and Pécs listed as Kollmax. [P] | Group-wide 12-factory footprint and output include other countries, and are NOT Hungarian-only capacity.",
+        "reportCountry": "HU",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "ppf-hu-sopronhorpacs",
+    "companyId": "ppf",
+    "name": "Sopronhorpács",
+    "country": "HU",
+    "location": "Sopronhorpács",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_9_Countries.docx",
+        "locator": "block 449, row 2",
+        "excerpt": "Partner in Pet Food (PPF) | Company headquartered in Budapest with Hungarian manufacturing addresses Dombóvár-Kaposszekcső, Sopronhorpács, and Pécs listed as Kollmax. [P] | Group-wide 12-factory footprint and output include other countries, and are NOT Hungarian-only capacity.",
+        "reportCountry": "HU",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "ppf-hu-pecs",
+    "companyId": "kollmax",
+    "name": "Pécs",
+    "country": "HU",
+    "location": "Pécs",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_9_Countries.docx",
+        "locator": "block 449, row 2",
+        "excerpt": "Partner in Pet Food (PPF) | Company headquartered in Budapest with Hungarian manufacturing addresses Dombóvár-Kaposszekcső, Sopronhorpács, and Pécs listed as Kollmax. [P] | Group-wide 12-factory footprint and output include other countries, and are NOT Hungarian-only capacity.",
+        "reportCountry": "HU",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "purina-buk",
+    "companyId": "purina",
+    "name": "Bük site",
+    "country": "HU",
+    "location": "Bük",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_9_Countries.docx",
+        "locator": "block 449, row 3",
+        "excerpt": "Nestlé Purina — Bük | Hungarian pet-food site at Bük; 2017–20 construction work documented by contractor Market Építő. [T/H] | Construction timeline does not prove factory founding year nor standalone current annual tonnage.",
+        "reportCountry": "HU",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "2017–2020 contractor construction history is not founding or rated output."
+    ]
+  },
+  {
+    "id": "tanko-tenea",
+    "companyId": "tanko",
+    "name": "Tenea dry-food factory",
+    "country": "GR",
+    "location": "Tenea, Corinth",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [
+      "dry dog/cat food"
+    ],
+    "capacityTonnes": 170000,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "partially_primary_verified",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_9_Countries.docx",
+        "locator": "block 552, row 2",
+        "excerpt": "TANKO, Tenea dry pet-food factory | 170,000 tonnes/year RATED ANNUAL CAPACITY [P] | Direct company publication; not independently audited capacity, not production achieved, not market volume.",
+        "reportCountry": "GR",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [
+      {
+        "field": "ratedCapacity",
+        "assertedValue": 170000,
+        "verifiedValue": 170000,
+        "unit": "t/year",
+        "year": null,
+        "verificationStatus": "independently_checked_primary",
+        "sourceRefs": [
+          {
+            "file": "Pet_Food_Audit_9_Countries.docx",
+            "locator": "block 552, row 2",
+            "excerpt": "TANKO, Tenea dry pet-food factory | 170,000 tonnes/year RATED ANNUAL CAPACITY [P] | Direct company publication; not independently audited capacity, not production achieved, not market volume.",
+            "reportCountry": "GR",
+            "urls": [],
+            "status": "source_report_only"
+          }
+        ],
+        "independentSources": [
+          {
+            "sourceOrganization": "Official company website",
+            "url": "https://tankopetfood.com/en/who-we-are/production-facilities/",
+            "checkedAt": "2026-10-29",
+            "evidenceFile": "research/verification/companies-primary-2.txt",
+            "notes": "Dry dog/cat food rated capacity;not achieved output",
+            "verificationStatus": "independently_checked_primary"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Company rated claim; not independently audited or actual output."
+    ]
+  },
+  {
+    "id": "cd-edgeworthstown",
+    "companyId": "cd-foods",
+    "name": "Edgeworthstown manufacturing",
+    "country": "IE",
+    "location": "Edgeworthstown, County Longford",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": 1969,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_9_Countries.docx",
+        "locator": "block 649, row 2",
+        "excerpt": "C&D Foods | Company founded in 1969 at Edgeworthstown, County Longford; major international private-label pet-food producer and manufacturing footprint across Europe. [P] | Other European plants must not count as Irish facilities or domestic capacity.",
+        "reportCountry": "IE",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "voli-virovitica",
+    "companyId": "voli",
+    "name": "Virovitica dry extruded factory",
+    "country": "HR",
+    "location": "Virovitica",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [
+      "dry extruded food"
+    ],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_9_Countries.docx",
+        "locator": "block 849, row 2",
+        "excerpt": "Tvornica Dobre Hrane / Voli Voli | Croatian dry extruded pet-food manufacturer, factory Virovitica; roots cited by company as 2012; rebranded to Voli Voli. [P] | Company statement as only local extruded producer is self-reported; other specialised pet-food and treats businesses exist.",
+        "reportCountry": "HR",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "11,000t/year is2024 CEO interview secondary claim, not independently certified2026 capacity."
+    ]
+  },
+  {
+    "id": "miute-sisak",
+    "companyId": "miute",
+    "name": "Sisak reported treats activity",
+    "country": "HR",
+    "location": "Sisak",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "trade_directory_manufacturing_description",
+    "categories": [
+      "functional cat treats"
+    ],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_9_Countries.docx",
+        "locator": "block 849, row 3",
+        "excerpt": "MIUTÉ | Interzoo trade-fair profile lists Croatian functional cat-treat maker at Sisak with a claimed 25-year background. [T] | A claimed history or listed venue is not certified factory tonnage.",
+        "reportCountry": "HR",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "iltex-slanchevo",
+    "companyId": "iltex",
+    "name": "Slanchevo dry-food factory",
+    "country": "BG",
+    "location": "Slanchevo, near Varna",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": 2016,
+    "status": "source_report_operating",
+    "categories": [
+      "dry dog/cat food"
+    ],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_Bulgaria_Serbia_Slovenia_Lithuania_Latvia_2022-2026.docx",
+        "locator": "block 47, row 3",
+        "excerpt": "ILTEX EOOD | Official history: founded 1996 as distributor; packaging workshop 2001; newly built dry dog/cat factory commissioned 2016 at Slanchevo near Varna. Exporting to 15+ countries, according to company. [P] | Do not confuse distributor founding (1996) or packaging (2001) with manufacturing start (2016). Brand market share is company claim without numeric audited basis.",
+        "reportCountry": "BG",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "farmina-indija",
+    "companyId": "farmina-serbia",
+    "name": "Inđija factory",
+    "country": "RS",
+    "location": "Inđija",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_Bulgaria_Serbia_Slovenia_Lithuania_Latvia_2022-2026.docx",
+        "locator": "block 149, row 2",
+        "excerpt": "Farmina Pet Foods DOO, Inđija | Serbian Ministry of Agriculture and government confirm pet-food factory in Inđija, company active in Serbia since 2010; 2025 official visit confirms >40 export markets. [P] | Farmina is multinational Italian-origin ownership; Serbian plant local manufacturing does not make group production nationally Serbian. No direct current tonnes/year in official source.",
+        "reportCountry": "RS",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "Active in Serbia since2010 is not necessarily plant commissioning date."
+    ]
+  },
+  {
+    "id": "premil-kovin",
+    "companyId": "premil",
+    "name": "Kovin existing dry plant",
+    "country": "RS",
+    "location": "Kovin",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [
+      "dry food"
+    ],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_Bulgaria_Serbia_Slovenia_Lithuania_Latvia_2022-2026.docx",
+        "locator": "block 149, row 3",
+        "excerpt": "Premil DOO Kovin | Official Premil history: founded 1995; exports began 2009; modernised production in 2012; 2019 construction of second dry factory; wet factory construction commenced 2023; test preparations in 2025. [P] | Do NOT count second dry and wet factories as operating rated production just because construction/testing described in 2025.",
+        "reportCountry": "RS",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "premil-second-dry",
+    "companyId": "premil",
+    "name": "Second dry factory project",
+    "country": "RS",
+    "location": "Kovin",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "construction_or_testing_status_unresolved",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_Bulgaria_Serbia_Slovenia_Lithuania_Latvia_2022-2026.docx",
+        "locator": "block 149, row 3",
+        "excerpt": "Premil DOO Kovin | Official Premil history: founded 1995; exports began 2009; modernised production in 2012; 2019 construction of second dry factory; wet factory construction commenced 2023; test preparations in 2025. [P] | Do NOT count second dry and wet factories as operating rated production just because construction/testing described in 2025.",
+        "reportCountry": "RS",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "Construction2019; do not count as current output."
+    ]
+  },
+  {
+    "id": "premil-wet-project",
+    "companyId": "premil",
+    "name": "Wet factory project",
+    "country": "RS",
+    "location": "Kovin",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "construction_or_testing_status_unresolved",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_Bulgaria_Serbia_Slovenia_Lithuania_Latvia_2022-2026.docx",
+        "locator": "block 149, row 3",
+        "excerpt": "Premil DOO Kovin | Official Premil history: founded 1995; exports began 2009; modernised production in 2012; 2019 construction of second dry factory; wet factory construction commenced 2023; test preparations in 2025. [P] | Do NOT count second dry and wet factories as operating rated production just because construction/testing described in 2025.",
+        "reportCountry": "RS",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "Construction commenced2023; test preparations2025; no operational rating."
+    ]
+  },
+  {
+    "id": "danube-boljevci",
+    "companyId": "danube",
+    "name": "Boljevci production",
+    "country": "RS",
+    "location": "Boljevci",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [
+      "extruded food",
+      "cold-pressed food"
+    ],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_Bulgaria_Serbia_Slovenia_Lithuania_Latvia_2022-2026.docx",
+        "locator": "block 149, row 4",
+        "excerpt": "Danube Petfoods DOO | Official page locates pet-food factory at Boljevci and markets dry extruded and cold-pressed dog/cat food plus private-label manufacturing. [P] | Original commissioning date, exact annual output and named private-label buyers not independently verified.",
+        "reportCountry": "RS",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "akvatera-dry",
+    "companyId": "akvatera",
+    "name": "Akvatera dry-food factory",
+    "country": "LT",
+    "location": null,
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": 2004,
+    "status": "source_report_operating",
+    "categories": [
+      "dry food"
+    ],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "partially_primary_verified",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_Bulgaria_Serbia_Slovenia_Lithuania_Latvia_2022-2026.docx",
+        "locator": "block 354, row 2",
+        "excerpt": "AKVATERA LT / KIKA Group | Official Akvatera dry food factory has operated since 2004; company says Akvatera W wet plant opened 2025 at Žemaitkiemis near Kaunas, with up to 11,000 t/year rated capacity. [P] | 2004 applies dry factory, 2025 new wet factory. 11,000 t/year is company-reported rating, not actual tonnes produced in 2025; other KIKA businesses retail/distribution are not manufacturing.",
+        "reportCountry": "LT",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [
+      {
+        "field": "opened",
+        "assertedValue": 2004,
+        "verifiedValue": 2004,
+        "unit": "year",
+        "verificationStatus": "independently_checked_primary",
+        "independentSources": [
+          {
+            "sourceOrganization": "Official company website",
+            "url": "https://www.akvatera.eu/en/factories/",
+            "checkedAt": "2026-10-29",
+            "evidenceFile": "research/verification/companies-primary-1.txt",
+            "notes": "Factory opening/launch;distinct from company founding",
+            "verificationStatus": "independently_checked_primary"
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "akvatera-wet",
+    "companyId": "akvatera",
+    "name": "Akvatera W wet-food factory",
+    "country": "LT",
+    "location": "Žemaitkiemis, near Kaunas",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": 2025,
+    "status": "source_report_operating",
+    "categories": [
+      "wet food"
+    ],
+    "capacityTonnes": 11000,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "partially_primary_verified",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_Bulgaria_Serbia_Slovenia_Lithuania_Latvia_2022-2026.docx",
+        "locator": "block 354, row 2",
+        "excerpt": "AKVATERA LT / KIKA Group | Official Akvatera dry food factory has operated since 2004; company says Akvatera W wet plant opened 2025 at Žemaitkiemis near Kaunas, with up to 11,000 t/year rated capacity. [P] | 2004 applies dry factory, 2025 new wet factory. 11,000 t/year is company-reported rating, not actual tonnes produced in 2025; other KIKA businesses retail/distribution are not manufacturing.",
+        "reportCountry": "LT",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [
+      {
+        "field": "ratedCapacity",
+        "assertedValue": 11000,
+        "verifiedValue": 11000,
+        "unit": "t/year",
+        "year": null,
+        "verificationStatus": "independently_checked_primary",
+        "sourceRefs": [
+          {
+            "file": "Pet_Food_Audit_Bulgaria_Serbia_Slovenia_Lithuania_Latvia_2022-2026.docx",
+            "locator": "block 354, row 2",
+            "excerpt": "AKVATERA LT / KIKA Group | Official Akvatera dry food factory has operated since 2004; company says Akvatera W wet plant opened 2025 at Žemaitkiemis near Kaunas, with up to 11,000 t/year rated capacity. [P] | 2004 applies dry factory, 2025 new wet factory. 11,000 t/year is company-reported rating, not actual tonnes produced in 2025; other KIKA businesses retail/distribution are not manufacturing.",
+            "reportCountry": "LT",
+            "urls": [],
+            "status": "source_report_only"
+          }
+        ],
+        "independentSources": [
+          {
+            "sourceOrganization": "Official company website",
+            "url": "https://www.akvatera.eu/en/factories/",
+            "checkedAt": "2026-10-29",
+            "evidenceFile": "research/verification/companies-primary-1.txt",
+            "notes": "Akvatera W wet plant; up to11,000t/year;opened2025;dry plant since2004;KIKA GROUP",
+            "verificationStatus": "independently_checked_primary"
+          }
+        ]
+      },
+      {
+        "field": "opened",
+        "assertedValue": 2025,
+        "verifiedValue": 2025,
+        "unit": "year",
+        "verificationStatus": "independently_checked_primary",
+        "independentSources": [
+          {
+            "sourceOrganization": "Official company website",
+            "url": "https://www.akvatera.eu/en/factories/",
+            "checkedAt": "2026-10-29",
+            "evidenceFile": "research/verification/companies-primary-1.txt",
+            "notes": "Factory opening/launch;distinct from company founding",
+            "verificationStatus": "independently_checked_primary"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Company rated up to11,000t/year; part-year2025 not actual output."
+    ]
+  },
+  {
+    "id": "kormotech-kedainiai",
+    "companyId": "kormotech-lt",
+    "name": "Kėdainiai existing wet plant",
+    "country": "LT",
+    "location": "Kėdainiai",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": 2020,
+    "status": "source_report_operating",
+    "categories": [
+      "wet food"
+    ],
+    "capacityTonnes": 20000,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "partially_primary_verified",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_Bulgaria_Serbia_Slovenia_Lithuania_Latvia_2022-2026.docx",
+        "locator": "block 354, row 3",
+        "excerpt": "Kormotech UAB / Kormotech Group | Ukrainian-owned company commissioned wet pet-food plant in Kėdainiai, Lithuania in June 2020, confirmed by EBRD; company quotes up to 20,000 t/year current wet-food capacity. Second Lithuanian plant financed and under development. [P] | Existing 20,000 vs separately described 22,000 throughput and 60,000 t/year future goal are different figures/timelines. Do NOT treat planned new unit as operating annual output.",
+        "reportCountry": "LT",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [
+      {
+        "field": "ratedCapacity",
+        "assertedValue": 20000,
+        "verifiedValue": 20000,
+        "unit": "t/year",
+        "year": null,
+        "verificationStatus": "independently_checked_primary",
+        "sourceRefs": [
+          {
+            "file": "Pet_Food_Audit_Bulgaria_Serbia_Slovenia_Lithuania_Latvia_2022-2026.docx",
+            "locator": "block 354, row 3",
+            "excerpt": "Kormotech UAB / Kormotech Group | Ukrainian-owned company commissioned wet pet-food plant in Kėdainiai, Lithuania in June 2020, confirmed by EBRD; company quotes up to 20,000 t/year current wet-food capacity. Second Lithuanian plant financed and under development. [P] | Existing 20,000 vs separately described 22,000 throughput and 60,000 t/year future goal are different figures/timelines. Do NOT treat planned new unit as operating annual output.",
+            "reportCountry": "LT",
+            "urls": [],
+            "status": "source_report_only"
+          }
+        ],
+        "independentSources": [
+          {
+            "sourceOrganization": "Official company website",
+            "url": "https://kormotech.com/manufacture",
+            "checkedAt": "2026-10-29",
+            "evidenceFile": "research/verification/companies-primary-3.txt",
+            "notes": "Lithuanian existing wet facility upper bound;launched2020;other22,000baseline conflict retained",
+            "verificationStatus": "independently_checked_primary"
+          }
+        ]
+      },
+      {
+        "field": "opened",
+        "assertedValue": 2020,
+        "verifiedValue": 2020,
+        "unit": "year",
+        "verificationStatus": "independently_checked_primary",
+        "independentSources": [
+          {
+            "sourceOrganization": "Official company website",
+            "url": "https://kormotech.com/manufacture",
+            "checkedAt": "2026-10-29",
+            "evidenceFile": "research/verification/companies-primary-3.txt",
+            "notes": "Factory opening/launch;distinct from company founding",
+            "verificationStatus": "independently_checked_primary"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Company claim up to20,000; later22,000 base unresolved; do not merge vintages."
+    ]
+  },
+  {
+    "id": "kormotech-lt-expansion",
+    "companyId": "kormotech-lt",
+    "name": "Second Lithuanian factory project",
+    "country": "LT",
+    "location": null,
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "planned_expansion",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_Bulgaria_Serbia_Slovenia_Lithuania_Latvia_2022-2026.docx",
+        "locator": "block 357, row 4",
+        "excerpt": "Kormotech second Lithuania facility (planned expansion) | Company aims to reach ~60,000 tonnes/year group wet-food capability by 2028 [P/H] | Future target, not current plant output. EBRD confirms financing, not achieved capacity.",
+        "reportCountry": "LT",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "~60,000t/year future2028 group wet capability; not operating plant capacity."
+    ]
+  },
+  {
+    "id": "mars-gargzdai",
+    "companyId": "mars-lt",
+    "name": "Gargždai directory-listed manufacturer",
+    "country": "LT",
+    "location": "Gargždai",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "third_party_directory_only",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_Bulgaria_Serbia_Slovenia_Lithuania_Latvia_2022-2026.docx",
+        "locator": "block 354, row 5",
+        "excerpt": "Mars Lietuva (Gargždai) | A Latvian/Baltic business registry identifies the Gargždai pet-food manufacturer for Mars Lietuva; independently verifiable company facility capacity not obtained. [T] | Third-party directory evidence only: exact production line and capacity not verified by a dated original company publication.",
+        "reportCountry": "LT",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "pet-science-ventspils",
+    "companyId": "pet-science",
+    "name": "Ventspils wet-food startup",
+    "country": "LV",
+    "location": "Ventspils",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": 2026,
+    "status": "inauguration_reported_2026_output_unverified",
+    "categories": [
+      "wet dog/cat food"
+    ],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_Bulgaria_Serbia_Slovenia_Lithuania_Latvia_2022-2026.docx",
+        "locator": "block 458, row 2",
+        "excerpt": "SIA Pet Science Develop | Latvian municipal / Freeport of Ventspils official release dated 17 June 2026 says new premium wet dog/cat food facility to be inaugurated 19 June 2026; operating startup is 2026. [P] | Company established 2024; 2025 construction and anticipated 2026 production must not be labelled verified production in 2025.",
+        "reportCountry": "LV",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "First-phase10,000t/year design; second-phase20,000 planned2027. No2025 output."
+    ]
+  },
+  {
+    "id": "bioraw-ergli",
+    "companyId": "latvijas",
+    "name": "Ērgļi pet-food facility",
+    "country": "LV",
+    "location": "Ērgļi",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [
+      "frozen food",
+      "dried food",
+      "canned food"
+    ],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_Bulgaria_Serbia_Slovenia_Lithuania_Latvia_2022-2026.docx",
+        "locator": "block 458, row 3",
+        "excerpt": "SIA Latvijas gaļa / BioRaw PetFood | Official site states owner founded Aug 2010 and pet-food production facility at Ērgļi, with Latvian regulatory authorisation in Nov 2019. Produces frozen, dried and canned pet foods. [P] | Not all raw/frozen products necessarily classified as HS230910; pet-food tonnage and market share undisclosed.",
+        "reportCountry": "LV",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "Regulatory authorisation November2019, not necessarily original manufacture date."
+    ]
+  },
+  {
+    "id": "dogo-historical",
+    "companyId": "tukuma",
+    "name": "DOGO historical plant",
+    "country": "LV",
+    "location": null,
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": 2005,
+    "status": "historical_current_operation_unresolved",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Audit_Bulgaria_Serbia_Slovenia_Lithuania_Latvia_2022-2026.docx",
+        "locator": "block 458, row 4",
+        "excerpt": "AS Tukuma Straume / DOGO | Latvian business press described a dedicated DOGO pet-food plant commissioned 2005 and production in 2015. [T/H] | Historical third-party evidence only; current 2025 ownership/operating status, brand safety issues, capacity or current output not independently reverified.",
+        "reportCountry": "LV",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "2015 sales~300t/month is not current rated capacity or production."
+    ]
+  },
+  {
+    "id": "agrinatura-hadzici",
+    "companyId": "agrinatura",
+    "name": "Hadžići production",
+    "country": "BA",
+    "location": "Hadžići, Sarajevo region",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [
+      "dog/cat food",
+      "fish food"
+    ],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Data_Audit_7_Countries.docx",
+        "locator": "block 27, row 2",
+        "excerpt": "Agrinatura d.o.o. | Bosnia-based dog/cat and fish food manufacturer, production at Hadžići, Sarajevo region; factory area over 6,000 m² is corporate-reported. | No annual capacity/production verified; company claims about exclusivity are not independent industry census evidence. | [P1]",
+        "reportCountry": "BA",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "6,000sqm floor area not annual capacity."
+    ]
+  },
+  {
+    "id": "bosnet-historical",
+    "companyId": "bosnet",
+    "name": "Hadžići historical manufacturer",
+    "country": "BA",
+    "location": "Hadžići",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "historical_2014_current_operation_unresolved",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Data_Audit_7_Countries.docx",
+        "locator": "block 27, row 3",
+        "excerpt": "Other animal-feed entities | USDA FAS 2014 report historically listed Bosnet Hadžići and Gold MG / Donji Žabar as local dehydrated pet-food producers. | HISTORICAL 2014 source only; current operating status, ownership and specific HS 230910 outputs unverified. | [H1]",
+        "reportCountry": "BA",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "goldmg-historical",
+    "companyId": "gold-mg",
+    "name": "Donji Žabar historical manufacturer",
+    "country": "BA",
+    "location": "Donji Žabar",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "historical_2014_current_operation_unresolved",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Data_Audit_7_Countries.docx",
+        "locator": "block 27, row 3",
+        "excerpt": "Other animal-feed entities | USDA FAS 2014 report historically listed Bosnet Hadžići and Gold MG / Donji Žabar as local dehydrated pet-food producers. | HISTORICAL 2014 source only; current operating status, ownership and specific HS 230910 outputs unverified. | [H1]",
+        "reportCountry": "BA",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "altec-lipjan",
+    "companyId": "altec",
+    "name": "Lipjan directory-listed producer",
+    "country": "XK",
+    "location": "Lipjan",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "third_party_directory_only",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Data_Audit_7_Countries.docx",
+        "locator": "block 406, row 2",
+        "excerpt": "AL-TEC sh.p.k. / Poppins | Third-party Tridge supplier profile identifies Lipjan-based dog/cat-food producer, established 2013. | THIRD-PARTY listing only. Factory capacity, 2022–25 production volume, registered business data and customs code cannot be independently verified. | [T1]",
+        "reportCountry": "XK",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "pnh-san-gwann",
+    "companyId": "petnutritionhouse",
+    "name": "San Ġwann facility",
+    "country": "MT",
+    "location": "San Ġwann",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": 2022,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Data_Audit_7_Countries.docx",
+        "locator": "block 482, row 2",
+        "excerpt": "Pet Nutrition House Ltd | Maltese pet-food manufacturer founded 2001; official company confirms Prince, Princess, Bitesy and private label, San Ġwann factory/operations, and 2022 facility inauguration. | No verified current nameplate annual tonnes or production output, and not every SKU was necessarily Maltese-produced in each historical year. | [P1/P2]",
+        "reportCountry": "MT",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "2022 facility inauguration differs from2001 founding."
+    ]
+  },
+  {
+    "id": "bettys-registered",
+    "companyId": "bettys",
+    "name": "Approved raw-food establishment",
+    "country": "MT",
+    "location": null,
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "government_register_in_source_report",
+    "categories": [
+      "raw food"
+    ],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Data_Audit_7_Countries.docx",
+        "locator": "block 482, row 3",
+        "excerpt": "Betty’s Raw Recipes | Listed in Maltese government 2025 approved pet-food establishment register (raw food category). | Current firm capacity, founder date and brand market share not identified; government category does not establish annual tonnage. | [GOV]",
+        "reportCountry": "MT",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "pala-aaviku",
+    "companyId": "pala",
+    "name": "Aaviku food preparation",
+    "country": "EE",
+    "location": "Kesk tee 32-2, Aaviku",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [
+      "air-dried food",
+      "treats"
+    ],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Data_Audit_Estonia_Luxembourg_Iceland_Ukraine_Turkey_Belarus-Syed.docx",
+        "locator": "block 47, row 2",
+        "excerpt": "Pala Petfoods Estonia OÜ | Pala brand; official company pages identify manufacturing and food preparation in Estonia, Aaviku / Kesk tee 32-2. [P] | Company brand narrative supports local production but no independently measured national share or tonnes.",
+        "reportCountry": "EE",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "kormotech-ua-dry",
+    "companyId": "kormotech",
+    "name": "Ukrainian dry plant",
+    "country": "UA",
+    "location": null,
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": 2005,
+    "status": "source_report_operating",
+    "categories": [
+      "dry food"
+    ],
+    "capacityTonnes": 55000,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "partially_primary_verified",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Data_Audit_Estonia_Luxembourg_Iceland_Ukraine_Turkey_Belarus-Syed.docx",
+        "locator": "block 345, row 2",
+        "excerpt": "Kormotech Ukrainian dry plant | Up to 55,000 tonnes/year COMPANY stated rated capacity [P] | Nameplate/rated capacity, not 2025 actual output; date context from company page.",
+        "reportCountry": "UA",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [
+      {
+        "field": "ratedCapacity",
+        "assertedValue": 55000,
+        "verifiedValue": 55000,
+        "unit": "t/year",
+        "year": null,
+        "verificationStatus": "independently_checked_primary",
+        "sourceRefs": [
+          {
+            "file": "Pet_Food_Data_Audit_Estonia_Luxembourg_Iceland_Ukraine_Turkey_Belarus-Syed.docx",
+            "locator": "block 345, row 2",
+            "excerpt": "Kormotech Ukrainian dry plant | Up to 55,000 tonnes/year COMPANY stated rated capacity [P] | Nameplate/rated capacity, not 2025 actual output; date context from company page.",
+            "reportCountry": "UA",
+            "urls": [],
+            "status": "source_report_only"
+          }
+        ],
+        "independentSources": [
+          {
+            "sourceOrganization": "Official company website",
+            "url": "https://kormotech.com/manufacture",
+            "checkedAt": "2026-10-29",
+            "evidenceFile": "research/verification/companies-primary-3.txt",
+            "notes": "Ukrainian dry facility upper bound;launched2005",
+            "verificationStatus": "independently_checked_primary"
+          }
+        ]
+      },
+      {
+        "field": "opened",
+        "assertedValue": 2005,
+        "verifiedValue": 2005,
+        "unit": "year",
+        "verificationStatus": "independently_checked_primary",
+        "independentSources": [
+          {
+            "sourceOrganization": "Official company website",
+            "url": "https://kormotech.com/manufacture",
+            "checkedAt": "2026-10-29",
+            "evidenceFile": "research/verification/companies-primary-3.txt",
+            "notes": "Factory opening/launch;distinct from company founding",
+            "verificationStatus": "independently_checked_primary"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Company rated up to55,000t/year; no verified achieved output."
+    ]
+  },
+  {
+    "id": "kormotech-ua-wet",
+    "companyId": "kormotech",
+    "name": "Ukrainian wet plant",
+    "country": "UA",
+    "location": null,
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": 2011,
+    "status": "source_report_operating",
+    "categories": [
+      "wet food"
+    ],
+    "capacityTonnes": 27000,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "partially_primary_verified",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Data_Audit_Estonia_Luxembourg_Iceland_Ukraine_Turkey_Belarus-Syed.docx",
+        "locator": "block 345, row 3",
+        "excerpt": "Kormotech Ukrainian wet plant | Up to 27,000 tonnes/year COMPANY stated rated capacity [P] | Keep separate from Lithuania plant up to 20,000 tonnes/year [P].",
+        "reportCountry": "UA",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [
+      {
+        "field": "ratedCapacity",
+        "assertedValue": 27000,
+        "verifiedValue": 27000,
+        "unit": "t/year",
+        "year": null,
+        "verificationStatus": "independently_checked_primary",
+        "sourceRefs": [
+          {
+            "file": "Pet_Food_Data_Audit_Estonia_Luxembourg_Iceland_Ukraine_Turkey_Belarus-Syed.docx",
+            "locator": "block 345, row 3",
+            "excerpt": "Kormotech Ukrainian wet plant | Up to 27,000 tonnes/year COMPANY stated rated capacity [P] | Keep separate from Lithuania plant up to 20,000 tonnes/year [P].",
+            "reportCountry": "UA",
+            "urls": [],
+            "status": "source_report_only"
+          }
+        ],
+        "independentSources": [
+          {
+            "sourceOrganization": "Official company website",
+            "url": "https://kormotech.com/manufacture",
+            "checkedAt": "2026-10-29",
+            "evidenceFile": "research/verification/companies-primary-3.txt",
+            "notes": "Ukrainian wet facility upper bound;launched2011",
+            "verificationStatus": "independently_checked_primary"
+          }
+        ]
+      },
+      {
+        "field": "opened",
+        "assertedValue": 2011,
+        "verifiedValue": 2011,
+        "unit": "year",
+        "verificationStatus": "independently_checked_primary",
+        "independentSources": [
+          {
+            "sourceOrganization": "Official company website",
+            "url": "https://kormotech.com/manufacture",
+            "checkedAt": "2026-10-29",
+            "evidenceFile": "research/verification/companies-primary-3.txt",
+            "notes": "Factory opening/launch;distinct from company founding",
+            "verificationStatus": "independently_checked_primary"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Company rated up to27,000t/year; distinct from Lithuania."
+    ]
+  },
+  {
+    "id": "suziria-kalush",
+    "companyId": "suziria",
+    "name": "Kalush snacks facility",
+    "country": "UA",
+    "location": "Kalush",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": 2023,
+    "status": "source_report_operating",
+    "categories": [
+      "snacks"
+    ],
+    "capacityTonnes": 11000,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Data_Audit_Estonia_Luxembourg_Iceland_Ukraine_Turkey_Belarus-Syed.docx",
+        "locator": "block 345, row 4",
+        "excerpt": "Suziria Kalush snacks facility | Approx. 11,000 tonnes/year COMPANY published capacity [P] | SNACK production capacity, not all dry/wet pet food; do not treat 13,000 sqm multi-product building as tonne production.",
+        "reportCountry": "UA",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [
+      {
+        "field": "ratedCapacity",
+        "assertedValue": 11000,
+        "verifiedValue": null,
+        "unit": "t/year",
+        "year": null,
+        "verificationStatus": "source_report_only",
+        "sourceRefs": [
+          {
+            "file": "Pet_Food_Data_Audit_Estonia_Luxembourg_Iceland_Ukraine_Turkey_Belarus-Syed.docx",
+            "locator": "block 345, row 4",
+            "excerpt": "Suziria Kalush snacks facility | Approx. 11,000 tonnes/year COMPANY published capacity [P] | SNACK production capacity, not all dry/wet pet food; do not treat 13,000 sqm multi-product building as tonne production.",
+            "reportCountry": "UA",
+            "urls": [],
+            "status": "source_report_only"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Snacks capacity only; 13,000sqm multiproduct building is not capacity."
+    ]
+  },
+  {
+    "id": "lider-manisa-dry",
+    "companyId": "lider",
+    "name": "Manisa/Salihli dry operations",
+    "country": "TR",
+    "location": "Manisa / Salihli",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [
+      "dry food"
+    ],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Data_Audit_Estonia_Luxembourg_Iceland_Ukraine_Turkey_Belarus-Syed.docx",
+        "locator": "block 443, row 2",
+        "excerpt": "Lider Petfood | Company founded 2008, dry-food production at Manisa/Salihli; official history describes 2025 wet factory and Reflex / Spectrum brands. [P] | Dry capacity historical 2022 company claim; wet-factory output must not be included without facility-specific information.",
+        "reportCountry": "TR",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": [
+      "220,000t/year historical2022 corporate capacity; new wet factory separate."
+    ]
+  },
+  {
+    "id": "lider-wet-2025",
+    "companyId": "lider",
+    "name": "Wet factory described in2025 history",
+    "country": "TR",
+    "location": null,
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": 2025,
+    "status": "source_report_operating",
+    "categories": [
+      "wet food"
+    ],
+    "capacityTonnes": null,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Data_Audit_Estonia_Luxembourg_Iceland_Ukraine_Turkey_Belarus-Syed.docx",
+        "locator": "block 443, row 2",
+        "excerpt": "Lider Petfood | Company founded 2008, dry-food production at Manisa/Salihli; official history describes 2025 wet factory and Reflex / Spectrum brands. [P] | Dry capacity historical 2022 company claim; wet-factory output must not be included without facility-specific information.",
+        "reportCountry": "TR",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [],
+    "notes": []
+  },
+  {
+    "id": "hermos-salihli",
+    "companyId": "hermos",
+    "name": "Salihli dry-food plant",
+    "country": "TR",
+    "location": "Salihli",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": null,
+    "status": "source_report_operating",
+    "categories": [
+      "dry food"
+    ],
+    "capacityTonnes": 120000,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Data_Audit_Estonia_Luxembourg_Iceland_Ukraine_Turkey_Belarus-Syed.docx",
+        "locator": "block 446, row 3",
+        "excerpt": "Hermos Pet Food Salihli | 120,000 t/year COMPANY rated capacity [P] | Factory claimed annual capability, not audited operating output.",
+        "reportCountry": "TR",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [
+      {
+        "field": "ratedCapacity",
+        "assertedValue": 120000,
+        "verifiedValue": null,
+        "unit": "t/year",
+        "year": null,
+        "verificationStatus": "source_report_only",
+        "sourceRefs": [
+          {
+            "file": "Pet_Food_Data_Audit_Estonia_Luxembourg_Iceland_Ukraine_Turkey_Belarus-Syed.docx",
+            "locator": "block 446, row 3",
+            "excerpt": "Hermos Pet Food Salihli | 120,000 t/year COMPANY rated capacity [P] | Factory claimed annual capability, not audited operating output.",
+            "reportCountry": "TR",
+            "urls": [],
+            "status": "source_report_only"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Company rated capacity; not actual annual output."
+    ]
+  },
+  {
+    "id": "cagatay-izmir",
+    "companyId": "cagatay",
+    "name": "İzmir pet-food plant",
+    "country": "TR",
+    "location": "İzmir",
+    "latitude": null,
+    "longitude": null,
+    "coordinatesStatus": "not_disclosed_in_uploaded_reports",
+    "opened": 2001,
+    "status": "source_report_operating",
+    "categories": [],
+    "capacityTonnes": 45000,
+    "capacityYear": null,
+    "actualOutputTonnes": null,
+    "actualOutputYear": null,
+    "verificationStatus": "source_report_only",
+    "sourceRefs": [
+      {
+        "file": "Pet_Food_Data_Audit_Estonia_Luxembourg_Iceland_Ukraine_Turkey_Belarus-Syed.docx",
+        "locator": "block 446, row 4",
+        "excerpt": "Çağatay Pet Food İzmir | 45,000 t/year COMPANY rated capacity [P] | Separate site figure “35,000 tons products” is a different metric; do not reconcile without definition.",
+        "reportCountry": "TR",
+        "urls": [],
+        "status": "source_report_only"
+      }
+    ],
+    "claims": [
+      {
+        "field": "ratedCapacity",
+        "assertedValue": 45000,
+        "verifiedValue": null,
+        "unit": "t/year",
+        "year": null,
+        "verificationStatus": "source_report_only",
+        "sourceRefs": [
+          {
+            "file": "Pet_Food_Data_Audit_Estonia_Luxembourg_Iceland_Ukraine_Turkey_Belarus-Syed.docx",
+            "locator": "block 446, row 4",
+            "excerpt": "Çağatay Pet Food İzmir | 45,000 t/year COMPANY rated capacity [P] | Separate site figure “35,000 tons products” is a different metric; do not reconcile without definition.",
+            "reportCountry": "TR",
+            "urls": [],
+            "status": "source_report_only"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "45,000t/year company rated; separate35,000tons products metric unresolved."
+    ]
+  }
+]

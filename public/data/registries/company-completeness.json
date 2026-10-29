@@ -1,0 +1,52 @@
+{
+  "sourceReports": 8,
+  "uniqueCompanies": 194,
+  "namedCompanyOrGroupEntities": 185,
+  "brandOnlyLegalIdentityPlaceholders": 9,
+  "manufacturerEntities": 95,
+  "manufacturerNameOccurrences": 757,
+  "reportOperatingManufacturers": 80,
+  "companyNameOccurrences": 1046,
+  "sourceReportBrands": 184,
+  "totalBrands": 193,
+  "factoryOrProjectRecords": 97,
+  "relationshipRecords": 251,
+  "companiesWithAuthenticatedLogos": 4,
+  "brandsWithAuthenticatedLogos": 2,
+  "companiesWithUnavailableLogos": 190,
+  "brandsWithUnavailableLogos": 191,
+  "brandsWithoutEstablishedOwner": 24,
+  "unresolvedCompanyIdentities": 20,
+  "independentlyCheckedCapacityOrOutputClaims": 8,
+  "logoNote": "Authenticated artwork includes explicitly scoped parent marks; see logo-sources.json for provenance, vintage and permitted editorial context. No trademark license or endorsement is inferred.",
+  "wordSourceExtractionCounts": {
+    "uniqueCompanies": 175,
+    "namedCompanyOrGroupEntities": 166,
+    "brandOnlyLegalIdentityPlaceholders": 9,
+    "manufacturerEntities": 91,
+    "manufacturerNameOccurrences": 757,
+    "reportOperatingManufacturers": 76,
+    "companyNameOccurrences": 1022,
+    "sourceReportBrands": 184,
+    "totalBrands": 185,
+    "relationshipRecords": 243
+  },
+  "ukPdfEnhancement": {
+    "source": "EU PPT.pdf",
+    "pages": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "newCompanyEntries": 19,
+    "newBrandEntries": 8,
+    "newRelationshipEntries": 8,
+    "companyDeduplication": "Pet's Choice \u2192 existing Pets Choice",
+    "productVariantsRetainedSeparately": 10,
+    "notAdded": "IPN/Inspired Pet Nutrition is not explicitly named on these PDF pages.",
+    "verificationStatus": "source_report_only",
+    "foundingAndCapacity": "Not populated; no numeric PDF manufacturer claim promoted to verified data."
+  }
+}

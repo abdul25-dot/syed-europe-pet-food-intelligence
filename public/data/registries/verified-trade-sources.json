@@ -1,0 +1,82 @@
+[
+  {
+    "id": "wits-2022-exports",
+    "url": "https://wits.worldbank.org/trade/comtrade/en/country/ALL/year/2022/tradeflow/Exports/partner/WLD/product/230910",
+    "organization": "World Bank WITS / UN Comtrade",
+    "year": 2022,
+    "accessed": "2026-10-29",
+    "verified": true,
+    "family": "UN Comtrade",
+    "method": "Direct web-tool read of official WITS table. Direct Python HTTP download returned403; stored web text is actual accessed evidence."
+  },
+  {
+    "id": "wits-2022-imports",
+    "url": "https://wits.worldbank.org/trade/comtrade/en/country/ALL/year/2022/tradeflow/Imports/partner/WLD/product/230910",
+    "organization": "World Bank WITS / UN Comtrade",
+    "year": 2022,
+    "accessed": "2026-10-29",
+    "verified": true,
+    "family": "UN Comtrade",
+    "method": "Direct web-tool read of official WITS table. Direct Python HTTP download returned403; stored web text is actual accessed evidence."
+  },
+  {
+    "id": "wits-2023-exports",
+    "url": "https://wits.worldbank.org/trade/comtrade/en/country/ALL/year/2023/tradeflow/Exports/partner/WLD/product/230910",
+    "organization": "World Bank WITS / UN Comtrade",
+    "year": 2023,
+    "accessed": "2026-10-29",
+    "verified": true,
+    "family": "UN Comtrade",
+    "method": "Direct web-tool read of official WITS table. Direct Python HTTP download returned403; stored web text is actual accessed evidence."
+  },
+  {
+    "id": "wits-2023-imports",
+    "url": "https://wits.worldbank.org/trade/comtrade/en/country/ALL/year/2023/tradeflow/Imports/partner/WLD/product/230910",
+    "organization": "World Bank WITS / UN Comtrade",
+    "year": 2023,
+    "accessed": "2026-10-29",
+    "verified": true,
+    "family": "UN Comtrade",
+    "method": "Direct web-tool read of official WITS table. Direct Python HTTP download returned403; stored web text is actual accessed evidence."
+  },
+  {
+    "id": "wits-2024-exports",
+    "url": "https://wits.worldbank.org/trade/comtrade/en/country/ALL/year/2024/tradeflow/Exports/partner/WLD/product/230910",
+    "organization": "World Bank WITS / UN Comtrade",
+    "year": 2024,
+    "accessed": "2026-10-29",
+    "verified": true,
+    "family": "UN Comtrade",
+    "method": "Direct web-tool read of official WITS table. Direct Python HTTP download returned403; stored web text is actual accessed evidence."
+  },
+  {
+    "id": "wits-2024-imports",
+    "url": "https://wits.worldbank.org/trade/comtrade/en/country/ALL/year/2024/tradeflow/Imports/partner/WLD/product/230910",
+    "organization": "World Bank WITS / UN Comtrade",
+    "year": 2024,
+    "accessed": "2026-10-29",
+    "verified": true,
+    "family": "UN Comtrade",
+    "method": "Direct web-tool read of official WITS table. Direct Python HTTP download returned403; stored web text is actual accessed evidence."
+  },
+  {
+    "id": "wits-2025-exports",
+    "url": "https://wits.worldbank.org/trade/comtrade/en/country/ALL/year/2025/tradeflow/Exports/partner/WLD/product/230910",
+    "organization": "World Bank WITS / UN Comtrade",
+    "year": 2025,
+    "accessed": "2026-10-29",
+    "verified": true,
+    "family": "UN Comtrade",
+    "method": "Direct web-tool read of official WITS table. Direct Python HTTP download returned403; stored web text is actual accessed evidence."
+  },
+  {
+    "id": "wits-2025-imports",
+    "url": "https://wits.worldbank.org/trade/comtrade/en/country/ALL/year/2025/tradeflow/Imports/partner/WLD/product/230910",
+    "organization": "World Bank WITS / UN Comtrade",
+    "year": 2025,
+    "accessed": "2026-10-29",
+    "verified": true,
+    "family": "UN Comtrade",
+    "method": "Direct web-tool read of official WITS table. Direct Python HTTP download returned403; stored web text is actual accessed evidence."
+  }
+]
